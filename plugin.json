@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themepoche",
+  "name": "Thème Console de poche",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Les verts d’un écran LCD de console portable, de gros pixels et une trame de points. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "poche",
+      "name": "Console de poche",
+      "style": "poche",
+      "hue": 85,
+      "sat": 38,
+      "accent": "#9bbc0f",
+      "light": "#d6e88a",
+      "third": "#e8c35a",
+      "lift": 2.4,
+      "about": "Les verts d’un écran LCD de console portable, de gros pixels et une trame de points."
+    }
+  ]
+}
