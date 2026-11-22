@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.themepoche",
+  "repo": "NDesumeur/neodex-plugin-theme-poche",
+  "version": "1.0.0",
+  "sha256": "109cc8e70b60491c3ffe2ca341294890a24e2f58a05a8f58b8cee8494bf2e0e4",
+  "approvedAt": "2026-11-22T19:05:25.560Z",
+  "neobase": ">=4.1.0",
+  "signature": "HxwlOEqa1Mx4EvkHFChzmbIiBnZLRvO6vZOey5JXVmzXNKFJk2w4eKgaD740drSnDUR4V0tlE3Ou+S/L01ElBA=="
+}
