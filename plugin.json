@@ -1,7 +1,7 @@
 {
   "id": "neodex.themepoche",
   "name": "Thème Console de poche",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#d6e88a",
       "third": "#e8c35a",
       "lift": 2.4,
-      "about": "Les verts d’un écran LCD de console portable, de gros pixels et une trame de points."
+      "about": "Les verts d’un écran LCD de console portable, de gros pixels et une trame de points.",
+      "css": "poche.css",
+      "taskbar": "poche-barre.css"
     }
   ]
 }

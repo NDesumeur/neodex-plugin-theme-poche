@@ -1,0 +1,4 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=poche] body{--barF:linear-gradient(0deg,var(--line),var(--navy))}
+[data-style=poche] body::before{height:5px;background:var(--out);box-shadow:none}
+[data-style=poche] #start{border-radius:12px}
